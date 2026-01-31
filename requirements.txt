@@ -1,0 +1,7 @@
+python-telegram-bot
+google-generativeai
+pytz
+requests
+beautifulsoup4
+flask
+gunicorn
